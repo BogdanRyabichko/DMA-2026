@@ -1,6 +1,5 @@
 # Ответы на 91 экзаменационный вопрос по разработке мобильных приложений
 
-<img width="1782" height="985" alt="image" src="https://github.com/user-attachments/assets/f7c18838-b2db-4b5e-b7f4-404212987816" />
 
 ## Вопросы и ответы
 
